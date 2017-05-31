@@ -48,6 +48,7 @@ We deploy the applications with a [Deployment](https://kubernetes.io/docs/concep
 It doesn't matter if you apply a deployment file, Kubernetes will just update the deployment.
 
 You verify your deployments by running : `kubectl get deployment`
+
 Output :
 
 	NAME       DESIRED   CURRENT   UP-TO-DATE   AVAILABLE   AGE
@@ -55,5 +56,12 @@ Output :
 	product    1         1         1            1           2d
 	stock      1         1         1            1           2d
 
+You can alson verify running pods by running `kubectl get pod`
 
+Output
+
+	NAME                       READY     STATUS    RESTARTS   AGE
+	frontend-279349576-j6xc2   1/1       Running   1          2d
+	product-1522879937-rtfbg   1/1       Running   1          2d
+	stock-3861662506-g6zbv     1/1       Running   1          2d
 # Expose the frontend
