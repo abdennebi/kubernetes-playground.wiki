@@ -56,7 +56,7 @@ Output :
 	product    1         1         1            1           2d
 	stock      1         1         1            1           2d
 
-You can alson verify running pods by running `kubectl get pod`
+You can also verify running pods by running `kubectl get pod`
 
 Output
 
@@ -64,4 +64,22 @@ Output
 	frontend-279349576-j6xc2   1/1       Running   1          2d
 	product-1522879937-rtfbg   1/1       Running   1          2d
 	stock-3861662506-g6zbv     1/1       Running   1          2d
+
+An view logs of any pod. For example, to print to console the logs of `stock-3861662506-g6zbv`, just run `kubectl logs  stock-3861662506-g6zbv`
+
+Output :
+
+	  .   ____          _            __ _ _
+	 /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+	( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+	 \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+	  '  |____| .__|_| |_|_| |_\__, | / / / /
+	 =========|_|==============|___/=/_/_/_/
+	 :: Spring Boot ::        (v1.5.3.RELEASE)
+
+	2017-05-31 22:58:37.499  INFO 1 --- [           main] c.g.abdennebi.StockServiceApplication    : Starting StockServiceApplication v1.0.0-SNAPSHOT on stock-3861662506-g6zbv with PID 1 (/stock-service.jar started by root in /)
+	....
+
+
+
 # Expose the frontend
