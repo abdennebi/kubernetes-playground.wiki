@@ -2,7 +2,7 @@
 
 1 - Install the latest version of Virtualbox
 
-2 - Install the latest version of Vagrant
+2 - Install the latest version of Vagrant from http://www.vagrantup.com/downloads.html
 
 3 - run the following commands :
 
