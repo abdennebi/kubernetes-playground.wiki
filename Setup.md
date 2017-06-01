@@ -6,8 +6,9 @@
 
 3 - run the following commands :
 
-	sudo mv /opt/vagrant/embedded/bin/openssl /opt/vagrant/embedded/bin/openssl.orig
-	sudo ln -sf /usr/bin/openssl /opt/vagrant/embedded/bin/openssl 
+**`sudo mv /opt/vagrant/embedded/bin/openssl /opt/vagrant/embedded/bin/openssl.orig`**
+
+**`sudo ln -sf /usr/bin/openssl /opt/vagrant/embedded/bin/openssl `**
 
 
 # 2 Create a Kubernetes Cluster
@@ -28,23 +29,22 @@
 
 Run the commands bellow :
 
-`kubectl config set-cluster vagrant-multi-cluster --server=https://172.17.4.101:443 --certificate-authority=${PWD}/ssl/ca.pem`
+**`kubectl config set-cluster vagrant-multi-cluster --server=https://172.17.4.101:443 --certificate-authority=${PWD}/ssl/ca.pem`**
 
-`kubectl config set-credentials vagrant-multi-admin --certificate-authority=${PWD}/ssl/ca.pem --client-key=${PWD}/ssl/admin-key.pem --client-certificate=${PWD}/ssl/admin.pem`
+**`kubectl config set-credentials vagrant-multi-admin --certificate-authority=${PWD}/ssl/ca.pem --client-key=${PWD}/ssl/admin-key.pem --client-certificate=${PWD}/ssl/admin.pem`**
 
-`kubectl config set-context vagrant-multi --cluster=vagrant-multi-cluster --user=vagrant-multi-admin`
+**`kubectl config set-context vagrant-multi --cluster=vagrant-multi-cluster --user=vagrant-multi-admin`**
 
-`kubectl config use-context vagrant-multi`
+**`kubectl config use-context vagrant-multi`**
 
-Make sure that kubectl is in your path and verify that the cluster is correctly installed by running these commands :
+Make sure that kubectl is in your path and verify that the cluster is correctly installed by running these 	commands :
 
-	$ kubectl version
+`kubctl version`
 
 The output should look like :
 
-`Client Version: version.Info{Major:"1", Minor:"6", GitVersion:"v1.6.0", GitCommit:"fff5156092b56e6bd60fff75aad4dc9de6b6ef37", GitTreeState:"clean", BuildDate:"2017-03-28T16:36:33Z", GoVersion:"go1.7.5", Compiler:"gc", Platform:"linux/amd64"}`
-
-`Server Version: version.Info{Major:"1", Minor:"5", GitVersion:"v1.5.4+coreos.0", GitCommit:"97c11b097b1a2b194f1eddca8ce5468fcc83331c", GitTreeState:"clean", BuildDate:"2017-03-08T23:54:21Z", GoVersion:"go1.7.4", Compiler:"gc", Platform:"linux/amd64"}`
+	Client Version: version.Info{Major:"1", Minor:"6", GitVersion:"v1.6.0", GitCommit:"fff5156092b56e6bd60fff75aad4dc9de6b6ef37", GitTreeState:"clean", BuildDate:"2017-03-28T16:36:33Z", GoVersion:"go1.7.5", Compiler:"gc", Platform:"linux/amd64"}
+	Server Version: version.Info{Major:"1", Minor:"5", GitVersion:"v1.5.4+coreos.0", GitCommit:"97c11b097b1a2b194f1eddca8ce5468fcc83331c", GitTreeState:"clean", BuildDate:"2017-03-08T23:54:21Z", GoVersion:"go1.7.4", Compiler:"gc", Platform:"linux/amd64"}
 ---
 Verify that nodes are running:
 
@@ -60,9 +60,11 @@ Output :
 
 # 5 Prepare the demo
 
-	$ kubectl apply -f https://raw.githubusercontent.com/Abdennebi/kubernetes-playground/master/kubernetes/product-deployment.yaml
-	$ kubectl apply -f https://raw.githubusercontent.com/Abdennebi/kubernetes-playground/master/kubernetes/stock-deployment.yaml
-	$ kubectl apply -f https://raw.githubusercontent.com/Abdennebi/kubernetes-playground/master/kubernetes/frontend-deployment.yaml
+**`kubectl apply -f https://raw.githubusercontent.com/Abdennebi/kubernetes-playground/master/kubernetes/product-deployment.yaml`**
+
+**`kubectl apply -f https://raw.githubusercontent.com/Abdennebi/kubernetes-playground/master/kubernetes/stock-deployment.yaml`**
+
+**`kubectl apply -f https://raw.githubusercontent.com/Abdennebi/kubernetes-playground/master/kubernetes/frontend-deployment.yaml`**
 
 Run : `$ kubectl get pod`
 	
