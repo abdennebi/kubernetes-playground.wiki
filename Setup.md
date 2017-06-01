@@ -1,6 +1,6 @@
 # 1 Setup envrionment
 
-1 - Install the latest version of Virtualbox
+1 - Install the latest version of Virtualbox from https://www.virtualbox.org/wiki/Downloads
 
 2 - Install the latest version of Vagrant from http://www.vagrantup.com/downloads.html
 
