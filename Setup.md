@@ -29,13 +29,13 @@
 
 Run the commands bellow :
 
-**`kubectl config set-cluster vagrant-multi-cluster --server=https://172.17.4.101:443 --certificate-authority=${PWD}/ssl/ca.pem`**
+**`kubectl config set-cluster showcase --server=https://172.17.4.101:443 --certificate-authority=${PWD}/ssl/ca.pem`**
 
-**`kubectl config set-credentials vagrant-multi-admin --certificate-authority=${PWD}/ssl/ca.pem --client-key=${PWD}/ssl/admin-key.pem --client-certificate=${PWD}/ssl/admin.pem`**
+**`kubectl config set-credentials admin --certificate-authority=${PWD}/ssl/ca.pem --client-key=${PWD}/ssl/admin-key.pem --client-certificate=${PWD}/ssl/admin.pem`**
 
-**`kubectl config set-context vagrant-multi --cluster=vagrant-multi-cluster --user=vagrant-multi-admin`**
+**`kubectl config set-context showcase --cluster=showcase --user=admin`**
 
-**`kubectl config use-context vagrant-multi`**
+**`kubectl config use-context showcase`**
 
 Make sure that kubectl is in your path and verify that the cluster is correctly installed by running these 	commands :
 
