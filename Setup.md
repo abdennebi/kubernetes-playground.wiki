@@ -13,11 +13,11 @@
 
 # 2 Create a Kubernetes Cluster
 
-1- `git clone https://github.com/coreos/coreos-kubernetes.git`
+1- **`git clone https://github.com/coreos/coreos-kubernetes.git`**
 
-2- `cd coreos-kubernetes/multi-node/vagrant`
+2- **`cd coreos-kubernetes/multi-node/vagrant`**
 
-3- `vagrant up`
+3- **`vagrant up`**
 
 # 3 Install kubectl 
 
